@@ -2,7 +2,7 @@
 
 EduWISP runs on four kinds of Debian 13 servers, all installed from the same signed ISO:
 **school or family** (the data), **backup** (encrypted archives), **proxy** (the only one with a
-public address) and **console** (manages every server, from the internal network only).
+public address) and **dashboard** (manages every server, from the internal network only).
 
 ## 1. Install
 
@@ -18,13 +18,13 @@ public address) and **console** (manages every server, from the internal network
 With Ansible: remote backup, alert mail, proxy sites, certificates, security logs forwarded to
 the backup server. Finally test a backup and a restore.
 
-## 3. Day to day: the console
+## 3. Day to day: the dashboard
 
-![All servers at a glance](../../img/console-tutti.jpg)
+![All servers at a glance](../../img/dashboard-tutti.jpg)
 
 Disks, services, backups and certificates of every server. From the **Azioni** tab:
 
-![Confirmed actions](../../img/console-azioni.jpg)
+![Confirmed actions](../../img/dashboard-azioni.jpg)
 
 - **update packages**, **backup now**, **reload certificate**: one confirmation;
 - **restore from a backup**: pick the backup from the list, type the server name, fresh 2FA code;
@@ -32,7 +32,7 @@ Disks, services, backups and certificates of every server. From the **Azioni** t
 
 Restore and reinstall start after 10 minutes, can be cancelled and send an email.
 
-![Restore: choose the backup](../../img/console-ripristina.jpg)
+![Restore: choose the backup](../../img/dashboard-ripristina.jpg)
 
 ## 4. Remember
 
