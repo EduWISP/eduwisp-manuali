@@ -1,5 +1,9 @@
 # Modifiche / Changes
 
+## v1.0.1 — 2026-12-29
+
+- Manuale del reparto IT: installazione e collegamento della console dei server, accesso con app di autenticazione, «in prova» al posto di «beta» (dalle pagine del sito). / *IT manual: installing and linking the server console.*
+
 ## v1.0.0
 
 - Prima versione: guide rapide illustrate e manuali dettagliati per reparto IT, docenti e
