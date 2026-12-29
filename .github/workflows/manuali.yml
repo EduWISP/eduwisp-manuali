@@ -1,0 +1,38 @@
+name: Manuali
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: EduWISP/docs
+          path: docs
+      - name: Strumenti
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq pandoc fonts-dejavu >/dev/null
+      - name: Genera PDF, ODT e DOCX
+        run: make DOCS=docs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: manuali
+          path: |
+            build/it/
+            build/en/
+      - name: Pubblica il rilascio
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p uscita
+          for f in build/it/* build/en/*; do [ -f "$f" ] && cp "$f" "uscita/$(basename "$(dirname "$f")")-$(basename "$f")"; done
+          gh release create "$GITHUB_REF_NAME" --title "Manuali $GITHUB_REF_NAME" --notes-file CHANGES.md uscita/*

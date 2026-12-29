@@ -1,0 +1,103 @@
+{
+  "_nota": "Ogni manuale: titolo, guida rapida in testa, poi le pagine del sito (repository docs) nell'ordine.",
+  "it": {
+    "reparto-it": {
+      "titolo": "Manuale per il reparto IT",
+      "guida": "reparto-it",
+      "pagine": [
+        "architettura/architettura.md",
+        "architettura/server.md",
+        "architettura/deployment.md",
+        "amministrazione-it/index.md",
+        "amministrazione-it/requisiti-e-iso.md",
+        "amministrazione-it/installazione-guidata.md",
+        "amministrazione-it/installazione-automatica.md",
+        "amministrazione-it/collegare-i-server.md",
+        "amministrazione-it/console-dei-server.md",
+        "amministrazione-it/ripristino-da-backup.md",
+        "amministrazione-it/autorita-e-registro.md",
+        "sicurezza-privacy/sicurezza.md",
+        "sicurezza-privacy/console-analisi-rischi.md",
+        "sicurezza-privacy/cifratura-da-capo-a-capo.md",
+        "sicurezza-privacy/test-di-penetrazione.md",
+        "sicurezza-privacy/privacy.md"
+      ]
+    },
+    "docenti": {
+      "titolo": "Manuale per docenti e dirigenza",
+      "guida": "docenti",
+      "pagine": [
+        "moduli/gestione-scolastica.md",
+        "moduli/cyberbullismo.md",
+        "sicurezza-privacy/sos-planimetrie-beacon.md",
+        "sicurezza-privacy/app-scuola.md"
+      ]
+    },
+    "famiglie": {
+      "titolo": "Manuale per le famiglie",
+      "guida": "famiglie",
+      "pagine": [
+        "moduli/family-control.md",
+        "sicurezza-privacy/app-famiglia.md",
+        "modulistica/consegna-tablet.md"
+      ]
+    },
+    "studenti": {
+      "titolo": "Manuale per gli studenti",
+      "guida": "studenti",
+      "pagine": [
+        "sicurezza-privacy/app-studente.md"
+      ]
+    }
+  },
+  "en": {
+    "it-department": {
+      "titolo": "IT department manual",
+      "guida": "it-department",
+      "pagine": [
+        "_en/architecture/architecture.md",
+        "_en/architecture/server.md",
+        "_en/architecture/deployment.md",
+        "_en/it-administration/index.md",
+        "_en/it-administration/requirements-and-iso.md",
+        "_en/it-administration/guided-install.md",
+        "_en/it-administration/unattended-install.md",
+        "_en/it-administration/connecting-the-servers.md",
+        "_en/it-administration/server-console.md",
+        "_en/it-administration/restore-from-backup.md",
+        "_en/it-administration/authorities-and-audit-log.md",
+        "_en/security-privacy/security.md",
+        "_en/security-privacy/console-risk-analysis.md",
+        "_en/security-privacy/end-to-end-encryption.md",
+        "_en/security-privacy/penetration-test.md",
+        "_en/security-privacy/privacy.md"
+      ]
+    },
+    "teachers": {
+      "titolo": "Manual for teachers and school leaders",
+      "guida": "teachers",
+      "pagine": [
+        "_en/modules/school-management.md",
+        "_en/modules/cyberbullying.md",
+        "_en/security-privacy/school-sos-floor-plans-beacons.md",
+        "_en/security-privacy/app-school.md"
+      ]
+    },
+    "families": {
+      "titolo": "Manual for families",
+      "guida": "families",
+      "pagine": [
+        "_en/modules/family-control.md",
+        "_en/security-privacy/app-family.md",
+        "_en/forms/tablet-handover.md"
+      ]
+    },
+    "students": {
+      "titolo": "Manual for students",
+      "guida": "students",
+      "pagine": [
+        "_en/security-privacy/app-student.md"
+      ]
+    }
+  }
+}

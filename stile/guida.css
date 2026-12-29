@@ -1,0 +1,4 @@
+/* SPDX-License-Identifier: CC-BY-SA-4.0 */
+/* Guida rapida: niente salto pagina ai titoli, schermate più piccole. */
+h1 { break-before: avoid; font-size: 18pt; }
+img { max-height: 70mm; }
