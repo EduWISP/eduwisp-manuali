@@ -1,5 +1,9 @@
 # Modifiche / Changes
 
+## Non rilasciato / Unreleased
+
+- La console diventa la «Dashboard dei server» in testi e immagini. / *The console becomes the “Server dashboard”.*
+
 ## v1.0.1 — 2026-12-29
 
 - Manuale del reparto IT: installazione e collegamento della console dei server, accesso con app di autenticazione, «in prova» al posto di «beta» (dalle pagine del sito). / *IT manual: installing and linking the server console.*
