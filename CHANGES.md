@@ -1,5 +1,9 @@
 # Modifiche / Changes
 
+## 1.0.8
+
+- Manuale IT: anche l'amministrazione della scuola si legge in inglese (piattaforma 1.0.31). *IT manual: school administration in English.*
+
 ## 1.0.7
 
 - Manuale IT: la dashboard dei server si legge anche in inglese; la lingua si cambia con il pulsante «Cambia». *IT manual: dashboard in English, language menu.*
