@@ -1,6 +1,10 @@
 # Modifiche / Changes
 
 
+## 1.0.5
+
+- Manuale IT: i comuni ufficiali ISTAT e ANPR (soppressi compresi) sono già caricati su ogni server dalla piattaforma 1.0.28. *IT manual: official municipality lists preloaded.*
+
 ## Non rilasciato / Unreleased
 
 - Manuale IT: comuni e Stati esteri (importazione da CSV). Guida famiglie: registrazione con dati anagrafici e codice fiscale, scelta della lingua. *IT manual: municipalities import. Family guide: sign-up details and language menu.*
