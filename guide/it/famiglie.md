@@ -22,6 +22,12 @@ docente scorretto (la segnalazione non è anonima).
 
 ## 3. Il controllo familiare (facoltativo)
 
+Ci si registra da soli dalla pagina **Registrati** del server della famiglia: nome e cognome,
+nome utente (va bene anche l'email), data e luogo di nascita e codice fiscale, che viene
+controllato subito e salvato cifrato. Poi si conferma l'email e un amministratore approva.
+In alto a destra si sceglie la lingua (italiano o inglese).
+
+
 Sul telefono del figlio l'app **Controllo familiare**, sul vostro l'app **EduWISP Famiglia**:
 
 ![Figli, regole e filtro](../../img/gen-figli.jpg)

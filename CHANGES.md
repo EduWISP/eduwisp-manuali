@@ -1,5 +1,10 @@
 # Modifiche / Changes
 
+
+## Non rilasciato / Unreleased
+
+- Manuale IT: comuni e Stati esteri (importazione da CSV). Guida famiglie: registrazione con dati anagrafici e codice fiscale, scelta della lingua. *IT manual: municipalities import. Family guide: sign-up details and language menu.*
+
 ## v1.0.3 — 2026-12-29
 
 - Schermate nuove della dashboard dei server. / *New server dashboard screenshots.*
