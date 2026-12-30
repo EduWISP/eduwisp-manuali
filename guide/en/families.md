@@ -22,6 +22,12 @@ teacher to the school (reports are not anonymous).
 
 ## 3. Parental control (optional)
 
+You sign up yourself from the **Sign up** page of the family server: first and last name,
+username (your email is fine too), date and place of birth and Italian tax code, which is
+checked at once and stored encrypted. Then you confirm your email and an administrator
+approves. The language (Italian or English) is chosen at the top right.
+
+
 The **Controllo familiare** app on the child's phone, **EduWISP Famiglia** on yours:
 
 ![Children, rules and filter](../../img/gen-figli.jpg)
