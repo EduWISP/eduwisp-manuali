@@ -1,5 +1,9 @@
 # Modifiche / Changes
 
+## 1.0.10
+
+- Manuale IT: il pannello di gestione (porta 9443) avrà il menu «Italiano · English» in fondo alla pagina, dalla prossima ISO. *IT manual: management panel language.*
+
 ## 1.0.9
 
 - Manuale IT: l'installatore della ISO avrà il menu «Lingua / Language» nella prima pagina (dalla prossima ISO). *IT manual: installer language menu.*
