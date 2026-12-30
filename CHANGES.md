@@ -1,5 +1,8 @@
 # Modifiche / Changes
 
+## 1.0.6
+
+- Manuale IT: nuovo capitolo «Lingue delle pagine» (italiano e inglese, ADR-0049). *IT manual: new chapter on page languages.*
 
 ## 1.0.5
 
