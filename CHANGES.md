@@ -1,5 +1,9 @@
 # Modifiche / Changes
 
+## 1.0.7
+
+- Manuale IT: la dashboard dei server si legge anche in inglese; la lingua si cambia con il pulsante «Cambia». *IT manual: dashboard in English, language menu.*
+
 ## 1.0.6
 
 - Manuale IT: nuovo capitolo «Lingue delle pagine» (italiano e inglese, ADR-0049). *IT manual: new chapter on page languages.*
