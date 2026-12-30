@@ -1,5 +1,9 @@
 # Modifiche / Changes
 
+## 1.0.9
+
+- Manuale IT: l'installatore della ISO avrà il menu «Lingua / Language» nella prima pagina (dalla prossima ISO). *IT manual: installer language menu.*
+
 ## 1.0.8
 
 - Manuale IT: anche l'amministrazione della scuola si legge in inglese (piattaforma 1.0.31). *IT manual: school administration in English.*
