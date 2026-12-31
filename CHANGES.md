@@ -1,5 +1,9 @@
 # Modifiche / Changes
 
+## 1.0.11
+
+- Manuale IT: installatore e pannello in inglese dalla ISO v1.3.4; esiti di certificato e proxy e comando `eduwisp-management` (lingua di `LANG`) dalla prossima ISO. *IT manual: languages from ISO v1.3.4, worker results and terminal command.*
+
 ## 1.0.10
 
 - Manuale IT: il pannello di gestione (porta 9443) avrà il menu «Italiano · English» in fondo alla pagina, dalla prossima ISO. *IT manual: management panel language.*
