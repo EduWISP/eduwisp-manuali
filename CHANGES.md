@@ -1,5 +1,9 @@
 # Modifiche / Changes
 
+## 1.0.12
+
+- Manuale IT: la dashboard riavvia i server (nome e codice di verifica) e mostra i registri delle ultime 24 ore. *IT manual: dashboard reboot and logs.*
+
 ## 1.0.11
 
 - Manuale IT: installatore e pannello in inglese dalla ISO v1.3.4; esiti di certificato e proxy e comando `eduwisp-management` (lingua di `LANG`) dalla prossima ISO. *IT manual: languages from ISO v1.3.4, worker results and terminal command.*
